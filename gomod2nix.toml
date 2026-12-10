@@ -42,13 +42,13 @@ cachePackages = [
     hash = 'sha256-ABf3fRR34Ts+1YabrSP3IGcgeLrj7gdxKefPMNHRhwU='
 
   [mod.'golang.org/x/crypto']
-    version = 'v0.60.0'
-    hash = 'sha256-dJDDT6qU8L/Xgj8A+wojca9zOYuUue9tZUa8vIkvA4s='
+    version = 'v0.61.0'
+    hash = 'sha256-VVBxzXw1XWn4/DnX40pFzu9nOnY02Kji77yJ8M73PQA='
 
   [mod.'golang.org/x/net']
-    version = 'v0.64.0'
-    hash = 'sha256-UGTFxH0Z1PCu4ZB2OEBjfA7ZYeZZhatxOOxVjeWdnRo='
+    version = 'v0.65.0'
+    hash = 'sha256-4ExAxFF8Q/kKUc05FPRBy9I6O1SgojSi5qfrXAs+aSM='
 
   [mod.'golang.org/x/sys']
-    version = 'v0.50.0'
-    hash = 'sha256-3T1I5T5pgbQBxRhN9Q2Ajvsy1kJW9WM/uddR9cOUVNA='
+    version = 'v0.51.0'
+    hash = 'sha256-VwpekRCcFYNHyIV2SEU1sy4ws1DkDI19wj2zzkee6Sc='
